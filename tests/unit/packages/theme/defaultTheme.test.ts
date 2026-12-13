@@ -49,8 +49,8 @@ const SPEC: Record<string, string> = {
   'color-node-tool': '#E8C4A6',
   'color-node-memory': '#D4A5D6',
   'color-node-image': '#F5B398',
-  'color-node-file': '#99C9FF',
-  'color-node-folder': '#F2C06B',
+  'color-node-file': '#FF80B7',
+  'color-node-folder': '#FCEEE8',
   agent: '#E291B5',
   // Container colors
   'color-container-project': '#B8E6D5',

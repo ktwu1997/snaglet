@@ -32,8 +32,8 @@
   --color-node-tool: #e8c4a6; /* tool icons */
   --color-node-memory: #d4a5d6; /* memory accents */
   --color-node-image: #f5b398; /* image icons */
-  --color-node-file: #99c9ff; /* file icons and chips */
-  --color-node-folder: #f2c06b; /* folder icons and chips */
+  --color-node-file: #ff80b7; /* file icons and chips */
+  --color-node-folder: #fceee8; /* folder icons and chips */
 
   /* Derived from the palette */
   /* Computed from the colors above (deriveThemeTokens) so any palette stays */

@@ -342,6 +342,6 @@ it('uses the light palette for unset file and folder colors and resets each inde
   expect(saved()).toEqual({ ...light, 'color-node-folder': '#445566' });
   expect(await run({ op: 'get' })).toContain('* color-node-folder #445566 (default #885715)');
   expect(await run({ op: 'reset', tokens: ['background', 'color-node-folder'] })).toContain(
-    'color-node-folder #445566 → #f2c06b'
+    'color-node-folder #445566 → #fceee8'
   );
 });

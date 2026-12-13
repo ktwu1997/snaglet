@@ -38,8 +38,8 @@ Theme view, and the CSS custom property that paints it (`--<key>`).
 | `color-node-tool`         | `#e8c4a6` | tools                                             |
 | `color-node-memory`       | `#d4a5d6` | memories                                          |
 | `color-node-image`        | `#f5b398` | images                                            |
-| `color-node-file`         | `#99c9ff` | file chips and icons                              |
-| `color-node-folder`       | `#f2c06b` | folder chips and icons                            |
+| `color-node-file`         | `#ff80b7` | file chips and icons                              |
+| `color-node-folder`       | `#fceee8` | folder chips and icons                            |
 
 `themeDefaults(colors)` uses the workspace's background and text colors to detect a light
 palette. On light palettes, unset file and folder colors use `#28649b` and `#885715`.

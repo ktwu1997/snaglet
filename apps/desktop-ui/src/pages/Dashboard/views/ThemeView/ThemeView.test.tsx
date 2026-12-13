@@ -29,8 +29,8 @@ describe('ThemeView — sections', () => {
     const section = heading.closest('section')!;
     expect(within(section).getByLabelText('Doc color')).toHaveValue(defaultTheme['color-node-doc']);
     expect(within(section).getByLabelText('Thread color')).toBeInTheDocument();
-    expect(within(section).getByLabelText('File color')).toHaveValue('#99c9ff');
-    expect(within(section).getByLabelText('Folder color')).toHaveValue('#f2c06b');
+    expect(within(section).getByLabelText('File color')).toHaveValue('#ff80b7');
+    expect(within(section).getByLabelText('Folder color')).toHaveValue('#fceee8');
   });
 
   it('names the default theme and offers a reset back to it', () => {

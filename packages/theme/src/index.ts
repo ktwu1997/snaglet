@@ -90,8 +90,8 @@ export const defaultTheme: ThemePalette = Object.freeze({
   'color-node-tool': '#e8c4a6', // soft tan
   'color-node-memory': '#d4a5d6', // light lavender
   'color-node-image': '#f5b398', // peachy coral
-  'color-node-file': '#99c9ff',
-  'color-node-folder': '#f2c06b',
+  'color-node-file': '#ff80b7',
+  'color-node-folder': '#fceee8',
 });
 
 const lightDefaults: ThemePalette = Object.freeze({
